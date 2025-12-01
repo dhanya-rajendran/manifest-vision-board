@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Manifest Wishes Pro",
+  "version": "0.1.0",
+  "description": "A Chrome extension for tasks, gratitude journal, vision board, 369 method, and timer.",
+  "host_permissions": [
+    "https://zenquotes.io/*"
+  ],
+  "action": {
+    "default_title": "Manifest Wishes Pro",
+    "default_popup": "index.html"
+  },
+  "icons": {}
+}
